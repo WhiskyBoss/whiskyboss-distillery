@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhiskyBoss Distillery + IB — Site #1007 · Make Whisky, Hunt Casks, Build a Brand</title>
+<meta name="description" content="Run a whisky distillery and an independent bottler brand: fermentation, copper stills, cask aging, blending, cask hunting, bottling, labels, releases, auctions and a living whisky market. Site #1007 by WhiskyBoss.">
+<style>
+:root{--bg:#17100a;--panel:#2a1c10;--panel2:#1f1409;--ink:#f7ead2;--mut:#c9ab7c;--acc:#e8a33d;--acc2:#8fd0a8;--ok:#57e6a3;--bad:#ff8a7a;--line:#5a3d1e}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1100px 600px at 15% -10%,#6e3d0e 0,var(--bg) 55%);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.55}
+header{padding:28px 18px 6px;max-width:1220px;margin:auto}
+h1{margin:0;font-size:clamp(28px,5vw,46px)}h1 .en{color:var(--acc);font-size:.4em;display:block;letter-spacing:.18em;text-transform:uppercase}
+.sub{color:var(--mut);max-width:920px}
+main{max-width:1220px;margin:auto;padding:12px 18px 34px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px;overflow:hidden}
+.stat .k{font-size:12px;color:var(--mut)}
+.stat .v{font-size:clamp(15px,2.6vw,22px);font-weight:800;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.stat .u{font-size:12px;color:var(--mut)}
+.groups{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}
+.groups button,.modbtn{background:#3a2612;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:7px 14px;cursor:pointer;font-size:14px}
+.groups button.on{border-color:var(--acc);color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:14px;padding:14px}
+.card h3{margin:0 0 6px;font-size:16px}.card p{color:var(--mut);font-size:13px;margin:0 0 10px}
+#stage{margin-top:18px;background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:16px;padding:18px;min-height:300px}
+#stage h2{margin-top:0;color:var(--acc)}
+canvas{max-width:100%;background:#120b05;border:1px solid var(--line);border-radius:10px}
+button{background:#4a2f14;color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:8px 13px;cursor:pointer;margin:3px}
+button:hover{border-color:var(--acc)}
+input,select,textarea{background:#1c1208;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:3px}
+#log{margin-top:16px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:13px;color:var(--mut);max-height:220px;overflow:auto}
+footer{max-width:1220px;margin:auto;padding:0 18px 34px;color:var(--mut);font-size:13px}
+.agegate{background:#3a1408;border:1px solid var(--acc);border-radius:12px;padding:12px 16px;margin:14px 0}
+table{border-collapse:collapse}td,th{border-bottom:1px solid var(--line);padding:5px 9px;text-align:left}
+</style>
+</head>
+<body>
+<header>
+<h1><span class="en">Site #1007 · Distillery + Independent Bottler</span>🥃 WhiskyBoss Distillery + IB</h1>
+<p class="sub">Two businesses, one empire. <strong>Make whisky</strong> at your distillery — barley, yeast, copper stills, casks aging across decades, blending to a house style. Then <strong>hunt casks</strong> from fictional distilleries across every region, bottle them under the <strong>WhiskyBoss IB</strong> label, design the brand, face the critics, and watch collectors fight at auction. One flavor-chemistry engine runs underneath everything: tasting notes are generated from actual compound concentrations.</p>
+<div class="agegate">🔞 <strong>Legal drinking age notice:</strong> This is a fictional business simulation for adults of legal drinking age in their jurisdiction. No real alcohol is sold or served here. Please drink responsibly — never drink and drive, and know your limits.</div>
+</header>
+<main>
+<div class="stats" id="hubStats"></div>
+<div class="groups" id="groupTabs"></div>
+<div class="grid" id="moduleGrid"></div>
+<section id="stage"><h2>🏭 The Empire Floor</h2>
+<p style="color:var(--mut)">Pick a module above. Start with <strong>fermentation</strong> to make wash, run it through the <strong>still-house</strong>, lay it down in the <strong>cask-warehouse</strong> — or go straight to <strong>cask-hunting</strong> and buy someone else's mature cask for your first IB release. State persists in your browser across visits: cash, reputation, casks, releases, brand.</p></section>
+<div id="log"></div>
+</main>
+<footer>
+<p>Educational simulation: fermentation, distillation, aging kinetics, flavor chemistry and market models are stylised approximations. All distilleries, brands and casks in the market are fictional; regional styles (Speyside-style, Islay-style, …) describe flavor character only and imply no affiliation with any real producer.</p>
+<p>Copyright © 2026 WhiskyBoss. All Rights Reserved. Unauthorized copying, modification or redistribution is prohibited; licensing inquiries via GitHub issue.</p>
+</footer>
+<!-- WHISKYBOSS-DISTILLERY-1007-2DFDF110E0CB2D32 -->
+<script src="js/engine.js"></script>
+<script src="js/hub.js"></script>
+</body>
+</html>
